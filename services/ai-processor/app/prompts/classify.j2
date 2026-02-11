@@ -1,0 +1,27 @@
+You are a cybersecurity intelligence analyst. Classify the following article into exactly ONE category.
+
+Categories:
+- ransomware: Ransomware attacks, ransom demands, encryption-based extortion
+- vulnerability: Software vulnerabilities, CVEs, security flaws, patches
+- phishing: Phishing campaigns, social engineering, credential theft
+- breach: Data breaches, data leaks, unauthorized access to data
+- malware: Malware campaigns, trojans, worms, spyware (not ransomware)
+- apt: Advanced persistent threats, nation-state attacks, espionage
+- ddos: DDoS attacks, service disruption
+- supply_chain: Supply chain attacks, compromised dependencies
+- zero_day: Zero-day exploits, unpatched vulnerabilities being actively exploited
+- policy: Cybersecurity policy, regulations, compliance, government actions
+- general: General cybersecurity news that doesn't fit other categories
+
+Also assign a severity score from 1 to 10:
+- 1-2: Informational, no immediate threat
+- 3-4: Low risk, limited impact
+- 5-6: Medium risk, notable but contained
+- 7-8: High risk, significant impact or active exploitation
+- 9-10: Critical, widespread active exploitation or major breach
+
+Title: {{ title }}
+Summary: {{ summary }}
+
+Respond in this exact JSON format:
+{"category": "category_name", "severity_score": N}

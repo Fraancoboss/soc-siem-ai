@@ -1,0 +1,6 @@
+[
+  { "model": "GPT-4", "elo": 96, "type": "closed" },
+  { "model": "Claude Opus", "elo": 94, "type": "closed" },
+  { "model": "Gemini Pro", "elo": 92, "type": "closed" },
+  { "model": "Grok", "elo": 90, "type": "closed" }
+]

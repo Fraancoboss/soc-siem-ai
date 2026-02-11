@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "soc-api"
+version = "0.1.0"
+description = "SOC-SIEM-AI API service"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.34",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.30",
+    "alembic>=1.14",
+    "pydantic-settings>=2.0",
+    "redis>=5.0",
+    "structlog>=24.0",
+    "starlette-exporter>=0.23",
+    "slowapi>=0.1.9",
+    "prometheus-client>=0.21",
+    "bcrypt>=4.2",
+    "PyJWT>=2.9",
+    "litellm>=1.50",
+    "stripe>=11.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "httpx>=0.28",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
