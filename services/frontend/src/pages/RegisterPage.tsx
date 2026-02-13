@@ -35,7 +35,7 @@ export default function RegisterPage() {
 
   return (
     <div className="flex min-h-[calc(100vh-4rem)] items-center justify-center">
-      <div className="w-full max-w-md rounded-xl border border-soc-border bg-soc-card p-6 shadow-panel">
+      <div className="relative w-full max-w-lg rounded-2xl border border-soc-border/80 bg-soc-card/86 p-6 shadow-panel backdrop-blur-sm sm:p-7">
         <h1 className="text-2xl font-semibold text-soc-text">Create account</h1>
         <p className="mt-1 text-sm text-soc-muted">
           Start free and upgrade when your SOC needs premium coverage.

@@ -31,11 +31,9 @@ export default function LoginPage() {
 
   return (
     <div className="flex min-h-[calc(100vh-4rem)] items-center justify-center">
-      <div className="w-full max-w-md rounded-xl border border-soc-border bg-soc-card p-6 shadow-panel">
+      <div className="relative w-full max-w-lg rounded-2xl border border-soc-border/80 bg-soc-card/86 p-6 shadow-panel backdrop-blur-sm sm:p-7">
         <h1 className="text-2xl font-semibold text-soc-text">Sign in</h1>
-        <p className="mt-1 text-sm text-soc-muted">
-          Access your threat intelligence workspace.
-        </p>
+        <p className="mt-1 text-sm text-soc-muted">Access your threat intelligence workspace.</p>
 
         <form onSubmit={onSubmit} className="mt-5 space-y-4">
           <label className="block">
